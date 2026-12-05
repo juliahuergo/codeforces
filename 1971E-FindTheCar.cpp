@@ -3,9 +3,6 @@
 #include <cmath>
 
 using namespace std;
-//(minutes del point <= al query) 
-// + distancia al siguiente * 
-// (minutos hasta la siguiente /distancia entre ambos points)
 
 void casoDePrueba() {
 	int end, nPoints, nQueries;
